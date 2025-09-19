@@ -1,0 +1,2 @@
+C:/Users/Public/iub_cgpa_calculator/android/app/.cxx/RelWithDebInfo/1o4z2q4k/x86_64/CMakeFiles/edit_cache.dir
+C:/Users/Public/iub_cgpa_calculator/android/app/.cxx/RelWithDebInfo/1o4z2q4k/x86_64/CMakeFiles/rebuild_cache.dir
